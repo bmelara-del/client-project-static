@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Static portfolio conversion from React to HTML, CSS, and JavaScript."
+    />
+    <title>Sebastian Ala Torre</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <canvas id="grid-canvas" aria-hidden="true"></canvas>
+      <div class="hero__content">
+        <h1 class="hero__title">Sebastian Ala Torre</h1>
+        <p class="hero__subtitle">Software Engineer</p>
+      </div>
+    </header>
+
+    <main class="content-shell">
+      <section class="projects-section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="section-title">projects</h2>
+        <div id="projects-list" class="projects-list"></div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading" class="section-title">contact</h2>
+        <div class="social-links" id="social-links"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
