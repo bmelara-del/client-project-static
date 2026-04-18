@@ -146,38 +146,6 @@ function renderSocials() {
     .join('')
 }
 
-function setupHeroScrollEffect() {
-  const hero = document.querySelector('.hero')
-  const content = document.querySelector('.hero__content')
-  if (!hero || !content) return
-
-  const update = () => {
-    const rect = hero.getBoundingClientRect()
-    const total = Math.max(rect.height, 1)
-    const progress = Math.min(Math.max(-rect.top / total, 0), 1)
-
-    const scale = 1 - progress * 0.75
-    const translateY = progress * total
-    const textY = progress * -360
-    const opacity = progress <= 0.2 ? 1 - progress / 0.2 : 0
-
-    content.style.transform = `translateY(${textY}px) scale(${Math.max(scale, 0.25)})`
-    content.style.opacity = `${Math.max(opacity, 0)}`
-
-    document.querySelectorAll('.project-card').forEach((card) => {
-      const cardRect = card.getBoundingClientRect()
-      const viewportMid = window.innerHeight / 2
-      const cardMid = cardRect.top + cardRect.height / 2
-      const active = Math.abs(viewportMid - cardMid) < cardRect.height * 0.45
-      card.classList.toggle('is-active', active)
-    })
-  }
-
-  update()
-  window.addEventListener('scroll', update, { passive: true })
-  window.addEventListener('resize', update)
-}
-
 function setupGridBackground() {
   const canvas = document.getElementById('grid-canvas')
   if (!canvas) return
@@ -307,5 +275,4 @@ function setupGridBackground() {
 
 renderProjects()
 renderSocials()
-setupHeroScrollEffect()
 setupGridBackground()
