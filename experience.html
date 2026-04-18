@@ -42,66 +42,106 @@
     </header>
 
     <main class="content-shell">
-  <section
-    class="projects-section"
-    id="experience"
-    aria-labelledby="experience-heading"
-  >
-    <h2 id="experience-heading" class="section-title">experience</h2>
+      <section class="projects-section" id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading" class="section-title">experience</h2>
 
-    <div class="projects-list">
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Software Engineering Projects</h3>
-            <p class="project-card__description">
-              Built full-stack and mobile applications using modern development
-              tools, with a focus on usability, responsive design, and clear
-              technical implementation.
-            </p>
-          </div>
-        </div>
-      </article>
+        <div class="projects-list accordion-list">
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Software Engineering Projects</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Built full-stack and mobile applications using modern development
+                  tools, with a focus on usability, responsive design, and clear
+                  technical implementation.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    This includes planning interfaces, organizing content clearly,
+                    and translating design requirements into maintainable code.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
 
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Team Collaboration</h3>
-            <p class="project-card__description">
-              Worked with peers, student teams, and organizations to plan,
-              design, and deliver technical solutions while communicating ideas
-              clearly and meeting project expectations.
-            </p>
-          </div>
-        </div>
-      </article>
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Team Collaboration</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Worked with peers, student teams, and organizations to plan,
+                  design, and deliver technical solutions while communicating ideas
+                  clearly and meeting project expectations.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    Collaboration involved discussing requirements, dividing tasks,
+                    reviewing work, and improving solutions through feedback.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
 
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">UI and Front-End Work</h3>
-            <p class="project-card__description">
-              Designed and implemented user-facing pages with attention to
-              layout, branding, accessibility, and cross-device consistency.
-            </p>
-          </div>
-        </div>
-      </article>
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">UI and Front-End Work</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Designed and implemented user-facing pages with attention to
+                  layout, branding, accessibility, and cross-device consistency.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    This included semantic HTML, responsive CSS, accessible
+                    navigation, and interface consistency across pages.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
 
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Problem Solving</h3>
-            <p class="project-card__description">
-              Applied programming, debugging, and systems thinking to break down
-              complex tasks into clear and maintainable solutions.
-            </p>
-          </div>
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Problem Solving</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Applied programming, debugging, and systems thinking to break down
+                  complex tasks into clear and maintainable solutions.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    The process typically included testing, identifying root causes,
+                    adjusting code structure, and verifying that fixes worked correctly.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
-      </article>
-    </div>
-  </section>
-</main>
+      </section>
+    </main>
 
     <script src="script.js"></script>
   </body>

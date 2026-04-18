@@ -42,62 +42,102 @@
     </header>
 
     <main class="content-shell">
-  <section
-    class="projects-section"
-    id="skills"
-    aria-labelledby="skills-heading"
-  >
-    <h2 id="skills-heading" class="section-title">skills</h2>
+      <section class="projects-section" id="skills" aria-labelledby="skills-heading">
+        <h2 id="skills-heading" class="section-title">skills</h2>
 
-    <div class="projects-list">
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Languages</h3>
-            <p class="project-card__description">
-              JavaScript, TypeScript, Java, HTML, CSS, Bash, and x86 Assembly.
-            </p>
-          </div>
-        </div>
-      </article>
+        <div class="projects-list accordion-list">
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Languages</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  JavaScript, TypeScript, Java, HTML, CSS, Bash, and x86 Assembly.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    These languages support web interfaces, application logic,
+                    scripting, and lower-level systems programming.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
 
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Frameworks and Libraries</h3>
-            <p class="project-card__description">
-              Next.js, React, Express, Flutter, and Framer Motion.
-            </p>
-          </div>
-        </div>
-      </article>
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Frameworks and Libraries</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Next.js, React, Express, Flutter, and Framer Motion.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    These tools help build interactive user interfaces, APIs,
+                    full-stack applications, and cross-platform mobile experiences.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
 
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Tools and Platforms</h3>
-            <p class="project-card__description">
-              Git, GitHub, MongoDB, Android Studio, Figma, Raspberry Pi, and
-              Vercel.
-            </p>
-          </div>
-        </div>
-      </article>
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Tools and Platforms</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Git, GitHub, MongoDB, Android Studio, Figma, Raspberry Pi, and
+                  Vercel.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    These platforms support version control, design work,
+                    deployment, databases, embedded systems, and development workflows.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
 
-      <article class="project-card">
-        <div class="project-card__body project-card__body--stack">
-          <div class="project-card__content project-card__content--full">
-            <h3 class="project-card__title">Core Strengths</h3>
-            <p class="project-card__description">
-              Responsive design, front-end development, collaboration,
-              debugging, problem solving, and technical communication.
-            </p>
-          </div>
+          <article class="project-card accordion-card">
+            <div class="project-card__header">
+              <h3 class="project-card__title">Core Strengths</h3>
+              <button class="accordion-toggle" type="button" aria-expanded="false">
+                View details
+              </button>
+            </div>
+            <div class="project-card__body project-card__body--stack">
+              <div class="project-card__content project-card__content--full">
+                <p class="project-card__description">
+                  Responsive design, front-end development, collaboration,
+                  debugging, problem solving, and technical communication.
+                </p>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    These strengths help connect technical ability with teamwork,
+                    usability, and reliable project execution.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
-      </article>
-    </div>
-  </section>
-</main>
+      </section>
+    </main>
 
     <script src="script.js"></script>
   </body>
